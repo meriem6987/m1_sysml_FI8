@@ -10,10 +10,10 @@ package antiSomnolence {
             part conducteur : Conducteur;
 
             message detecterSomnolence from capteur to systeme;
-            message evaluerSeuil from systeme to systeme;
-            message declencherPreAlerte from systeme to actionneur;
-            message vibrerAssise from actionneur to siege;
-            message ressentirVibration from siege to conducteur;
+            message evaluerSeuil from systeme to actionneur;
+            message declencherPreAlerte from actionneur to siege;
+            message vibrerAssise from siege to conducteur;
+            message ressentirVibration from conducteur to systeme;
         }
     }
 }

@@ -11,7 +11,7 @@ package antiSomnolence {
             part operateur : OperateurFlotte;
 
             message detecterAnomalie from capteur to systeme;
-            message horodater of evenement from systeme to calcul;
+            message horodaterEvenement from systeme to calcul;
             message sauvegarderLocal from calcul to systeme;
             message transmettreEvenement from systeme to operateur;
             message confirmerReception from operateur to systeme;
@@ -24,7 +24,7 @@ package antiSomnolence {
             part calcul : UniteTraitement;
 
             message detecterAnomalie from capteur to systeme;
-            message horodater of evenement from systeme to calcul;
+            message horodaterEvenement from systeme to calcul;
             message sauvegarderLocal from calcul to systeme;
             message signalerEchecTransmission from systeme to calcul;
             message confirmerStockageLocal from calcul to systeme;

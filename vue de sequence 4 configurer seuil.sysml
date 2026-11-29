@@ -5,17 +5,15 @@ package antiSomnolence {
         occurrence configurerSeuils {
             part operateur : OperateurFlotte;
             part systeme : SystemeAntiSomnolence;
-            part menu : Menu;
-            part dialogueReglage : DialogueReglage;
-            part reglage : Reglage;
+            part calcul : UniteTraitement;
 
             message demanderConfiguration from operateur to systeme;
-            message afficherMenu from systeme to menu;
-            message selectionnerItem from menu to systeme;
-            message afficherReglage from systeme to dialogueReglage;
-            message transmettreReglage from dialogueReglage to systeme;
-            message appliquerReglage from systeme to reglage;
-            message confirmerReglage from reglage to systeme;
+            message afficherMenu from systeme to calcul;
+            message selectionnerItem from calcul to systeme;
+            message afficherReglage from systeme to calcul;
+            message transmettreReglage from calcul to systeme;
+            message appliquerReglage from systeme to calcul;
+            message confirmerReglage from calcul to systeme;
             message notifierOperateur from systeme to operateur;
         }
     }
